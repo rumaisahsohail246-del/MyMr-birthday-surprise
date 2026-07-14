@@ -1,0 +1,1 @@
+const txt="Welcome My Love ❤️";let i=0;function t(){if(i<txt.length){type.innerHTML+=txt.charAt(i++);setTimeout(t,80)}}t();setInterval(()=>confetti({particleCount:30,spread:80,origin:{x:Math.random(),y:Math.random()-0.2}}),2500);function surprise(){msg.hidden=false;confetti({particleCount:250,spread:180});}
